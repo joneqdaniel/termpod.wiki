@@ -15,7 +15,7 @@
 
 #### POD file format derivates
 * [dummiesman/Poddy](https://github.com/dummiesman/Poddy) - POD GUI tool in C# supports [[EPD|Epd-Format-Reference]] `"tsal"` and dependencies for [[POD3|Pod-3-Format-Reference]]
-* [Malte0621/TermPod](https://github.com/Malte0621/TermPod) - extractor with old C version of this library
+* [KeyofBlueS/TermPod](https://github.com/KeyofBlueS/TermPod) - extractor based on improved old C version of this library
 * [jtrfp/jtrfp](https://github.com/jtrfp/jtrfp) - Java POD format library and wiki
 * [ghoost82/podextract](https://github.com/ghoost82/podextract) 
 * [[CPod]] - closed source proprietary library namespace used in Terminal Reality games
