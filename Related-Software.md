@@ -12,6 +12,8 @@
 * [StrikerMan780/TerminalFury](https://www.youtube.com/watch?v=1FbOGmDFV0s) - The most promising engine port from [StrikerTheHedgeFox](https://www.youtube.com/@StrikerTheHedgefox/videos) based on the original source aquisition with NDA
 * [KMaster/TerminalFury](https://archive.org/details/terminal-fury)
 * [jtrfp/terminal-recall](https://github.com/jtrfp/terminal-recall) - Java port of Terminal Velocity/Fury3/Hellbender engine games.
+* [jpez1432/Project-Monster](https://github.com/jpez1432/Project-Monster) - Project Monster - Freestyle MTM2 Clone
+* [Legacy-Monster-Freestyle-Racing](https://github.com/jpez1432/Legacy-Monster-Freestyle-Racing) - The original MFR MTM2 freestyle clone written back in the day...
 
 #### POD file format derivates
 * [dummiesman/Poddy](https://github.com/dummiesman/Poddy) - POD GUI tool in C# supports [[EPD|Epd-Format-Reference]] `"tsal"` and dependencies for [[POD3|Pod-3-Format-Reference]]
@@ -19,9 +21,15 @@
 * [jtrfp/jtrfp](https://github.com/jtrfp/jtrfp) - Java POD format library and wiki
 * [ghoost82/podextract](https://github.com/ghoost82/podextract) 
 * [[CPod]] - closed source proprietary library namespace used in Terminal Reality games
+* [Poddit](https://github.com/jpez1432/Poddit)
 
 #### Nocturne
 * [Nocturne Editor](https://www.moddb.com/downloads/nocturne-editor)
+
+#### Monster Truck Madness
+* [BinEdit3](https://github.com/jpez1432/BinEdit3)
+* [Traxx2](https://github.com/jpez1432/Traxx2)
+
 
 #### BloodRayne [2]
 * [PodTools](https://gamebanana.com/tools/17801)
